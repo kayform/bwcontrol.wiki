@@ -6,6 +6,7 @@
 1.1.Callback 역할
 
 |**Callback function**     |**역할**                     |**Calling time**                  |**Caller process**      |
+|---|---|---|
 |/2._PG_output_plugin_init |/2.callback 함수 등록   |pg_create_logical_replication_slot| backend process        |
 
 
