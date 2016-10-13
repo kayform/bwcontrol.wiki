@@ -6,6 +6,9 @@
 1.1.Callback 역할
 
 |**Callback function**     |**역할**                     |**Calling time**                  |**Caller process**      |
+
+
+
 |/2._PG_output_plugin_init |/2.callback 함수 등록   |pg_create_logical_replication_slot| backend process        |
 |                                                      pg_recvlogical에서 --create-slot  | -wal sender- backend 별도 세션수립            |
 |/2. pg_decode_startup     |Plugin을 초기화     | replication slot이 생성          |_PG_output_plugin_init  |
