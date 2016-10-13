@@ -1,7 +1,7 @@
-h1. Logical decoding Output Plugins 분석
+## Logical decoding Output Plugins 분석
 
 
-h2. ***1.test decoding***
+### ***1.test decoding***
 
 1.1.Callback 역할
 
@@ -43,7 +43,7 @@ h2. ***1.test decoding***
 
 1.3.기타
 
-h2. ***2.wal2json***
+### ***2.wal2json***
 
 2.1.Callback 역할 : test_decoding 동일(function name만 다름)
 2.2.Call flow : test_decoding 동일
@@ -57,7 +57,7 @@ h2. ***2.wal2json***
 >>bool		include_schemas;	// qualify tables 
 >>bool		include_types;		// include data types
 
-h2. ***3.bottlewater***
+### ***3.bottlewater***
 
 3.1.Callback 역할 : test_decoding 동일(function name만 다름)
 3.2.Call flow : test_decoding 동일
