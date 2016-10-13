@@ -5,19 +5,28 @@
 
 1.1.Callback 역할
 
-   |**Callback function**     |**역할**                     |**Calling time**                  |**Caller process**      |
-   |/2._PG_output_plugin_init |/2.callback 함수 등록   |pg_create_logical_replication_slot| backend process        |
-   |                                                      pg_recvlogical에서 --create-slot  | -wal sender- backend 별도 세션수립            |
-   |/2. pg_decode_startup     |Plugin을 초기화     | replication slot이 생성          |_PG_output_plugin_init  |
-   |                          각종 옵션 설정 |||
-   |pg_decode_shutdown        ||||
-   |pg_decode_begin_txn       |tx 시작을 로그에 Begin을기록 | commit시점 begin시 call안됨     | wal sender             |
-   |pg_decode_commit_txn      |tx 시작을 로그에 commit을기록 | commit시점                     | wal sender             |
-   |pg_decode_change          |변경된tuple을 format에 맞게 변환 | commit시점                     | wal sender             |
-   |pg_output_begin           ||||
-   |pg_decode_filter||||
+|**Callback function**     |**역할**                     |**Calling time**                  |**Caller process**      |
+|/2._PG_output_plugin_init |/2.callback 함수 등록   |pg_create_logical_replication_slot| backend process        |
+|                                                      pg_recvlogical에서 --create-slot  | -wal sender- backend 별도 세션수립            |
+|/2. pg_decode_startup     |Plugin을 초기화     | replication slot이 생성          |_PG_output_plugin_init  |
+|                          각종 옵션 설정 |||
+|pg_decode_shutdown        ||||
+|pg_decode_begin_txn       |tx 시작을 로그에 Begin을기록 | commit시점 begin시 call안됨     | wal sender             |
+|pg_decode_commit_txn      |tx 시작을 로그에 commit을기록 | commit시점                     | wal sender             |
+|pg_decode_change          |변경된tuple을 format에 맞게 변환 | commit시점                     | wal sender             |
+|pg_output_begin           ||||
+|pg_decode_filter||||
  
    
+
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+
+
 1.2.Call flow
    A. SQL에서 replication slot 생성 : pg_create_logical_replication_slot  
 > 1. psql에 맵핑된 backend process에서 output plugin 초기화
