@@ -10,7 +10,7 @@
 |/2._PG_output_plugin_init |/2.callback 함수 등록   |pg_create_logical_replication_slot| backend process        |
 
 
-|   |   |   |
+|**Callback function**   |   |   |
 |---|---|---|
 
 
