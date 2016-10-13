@@ -1,6 +1,6 @@
-h1. PostgreSQL 변경 데이터 전송
+# PostgreSQL 변경 데이터 전송
 
-h2.  **Logical Decoding**
+## **Logical Decoding**
 
 "PostgreSQL 9.4부터 Replication을 위해 추가된기능":https://www.postgresql.org/docs/9.5/static/logicaldecoding.html
 
