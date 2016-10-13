@@ -14,7 +14,7 @@ PG Server로부터 changed data stream을 수신하는 utility
 
 ## **Performance**
 
-조사 및 검토중....
+아래...
 
 ## **Settings**
 
