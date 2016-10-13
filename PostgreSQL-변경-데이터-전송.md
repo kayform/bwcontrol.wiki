@@ -108,8 +108,7 @@ Connection options:
   
 - Query : insert into emp_org select md5(random()::text), s from generate_series(1,1000000) s;
 
-|**Normal**   |**Rep Slot only**|**Decode
-                             Send & Recv**|
+|**Normal**   |**Rep Slot only**|**Decode Send & Recv**|
 |Time: 7636 ms|Time: 6551 ms|Time: 8229 ms |
 |Time: 4946 ms|Time: 8193 ms|Time: 8820 ms |
 |Time: 5673 ms|Time: 8229 ms|Time: 9952 ms |
