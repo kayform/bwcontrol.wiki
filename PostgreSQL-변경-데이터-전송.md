@@ -7,16 +7,16 @@
 - WAL log로부터 변화된 데이터를 Decoding하여 Custum form data로 Streaming(e.g JSON format)
 - Output Plugin 개발 필요(test_output plugin 기본제공)
 
-h2. **pg_recvlogical**
+## **pg_recvlogical**
 
 PG Server로부터 changed data stream을 수신하는 utility
 "control PostgreSQL logical decoding streams receiver":https://www.postgresql.org/docs/9.5/static/app-pgrecvlogical.html
 
-h2. **Performance**
+## **Performance**
 
 조사 및 검토중....
 
-h2. **Settings**
+## **Settings**
 
 - Logical Decoding 기능을 사용하기위해 옵션 조정
 
@@ -38,7 +38,7 @@ h2. **Settings**
     PostgreSQL Source directory에서 make; make install
 $PGHOME/lib/test_decoding.so
 
-h2. **Test**
+## **Test**
 
 - Restart PostgreSQL
 - "Logical Decoding Examples":https://www.postgresql.org/docs/9.5/static/logicaldecoding-example.html
@@ -96,7 +96,7 @@ Connection options:
 - Run DML operation(insert, update, delete)
 - Check the log (test.log)
 
-h2. **Perfomace Test**
+## **Perfomace Test**
 
 - 테스트 환경
 
@@ -147,7 +147,7 @@ h2. **Perfomace Test**
    - "현재 postgres incremental update 방법중 가장 효율적인 방법으로 평가":http://stackoverflow.com/questions/32836324/how-to-query-postgres-incremental-updates-since-a-specified-point-a-timestamp-o
    - pglogical 검토 고려
 
-h2. **참고**
+## **참고**
 
 - logical decoding
 
@@ -162,9 +162,9 @@ h2. **참고**
 
 "https://2ndquadrant.com/en/resources/pglogical/":https://2ndquadrant.com/en/resources/pglogical/
 
-h2. **추가**
+##. **추가**
 
-h4. **output plugins**
+### **output plugins**
 
 -another open source projects using logical decoding
 
