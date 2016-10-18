@@ -13,7 +13,7 @@ pg_create_ingest_table(text connection name);<br/>pg_delete_ingest_table(text co
 <a href="http://222.110.153.159/boards/82/topics/82" class="external">API정의서 참조</a>
 </blockquote>
 <h3 ><strong>Flow chart</strong><a href="#Flow-chart" class="wiki-anchor">&para;</a></h3>
-<pre><code><img src="http://222.110.153.159/attachments/download/302/Flowchart_kafka_connect_request.png" alt="" /></code></pre>
+<pre><code><img src="https://github.com/kayform/bwcontrol/blob/master/Flowchart_kafka_connect_request.png" alt="" /></code></pre>
 	<a name="2동기화-테이블-매핑"></a>
 <h2 ><b>2.동기화 테이블 매핑</b><a href="#2동기화-테이블-매핑" class="wiki-anchor">&para;</a></h2>
 	<a name="Synopsis-2"></a>
@@ -31,7 +31,7 @@ pg_create_ingest_table(text connection name);<br/>pg_delete_ingest_table(text co
 </blockquote>
 	<a name="Flow-chart-2"></a>
 <h3 ><strong>Flow chart</strong><a href="#Flow-chart-2" class="wiki-anchor">&para;</a></h3>
-<pre><code><img src="http://222.110.153.159/attachments/download/303/Flowchart_kafka_connect_request2.png" alt="" /><br /><img src="http://222.110.153.159/attachments/download/305/Flowchart_kafka_connect_request3.png" alt="" /></code></pre>
+<pre><code><img src="https://github.com/kayform/bwcontrol/blob/master/Flowchart_kafka_connect_request2.png" alt="" /><br /><img src="https://github.com/kayform/bwcontrol/blob/master/Flowchart_kafka_connect_request3.png" alt="" /></code></pre>
 	<a name="3동기화-중단실행"></a>
 <h2 ><b>3.동기화 중단/실행</b><a href="#3동기화-중단실행" class="wiki-anchor">&para;</a></h2>
 	<a name="Synopsis-3"></a>
@@ -49,7 +49,7 @@ pg_create_ingest_table(text connection name);<br/>pg_delete_ingest_table(text co
 </blockquote>
 	<a name="Flow-chart-3"></a>
 <h3 ><strong>Flow chart</strong><a href="#Flow-chart-3" class="wiki-anchor">&para;</a></h3>
-	<pre><code><img src="http://222.110.153.159/attachments/download/306/Flowchart_kafka_connect_request4.png" alt="" /></code></pre>
+<pre><code><img src="https://github.com/kayform/bwcontrol/blob/master/Flowchart_kafka_connect_request4.png" alt="" /></code></pre>
 	<a name="4동기화-상태-확인"></a>
 <h2 ><b>4.동기화 상태 확인</b><a href="#4동기화-상태-확인" class="wiki-anchor">&para;</a></h2>
 	<a name="Synopsis-4"></a>
@@ -67,6 +67,6 @@ pg_create_ingest_table(text connection name);<br/>pg_delete_ingest_table(text co
 </blockquote>
 	<a name="Flow-chart-4"></a>
 <h3 ><strong>Flow chart</strong><a href="#Flow-chart-4" class="wiki-anchor">&para;</a></h3>
-	<pre><code><img src="http://222.110.153.159/attachments/download/308/Flowchart_kafka_connect_request5.png" alt="" /></code></pre>
+<pre><code><img src="https://github.com/kayform/bwcontrol/blob/master/Flowchart_kafka_connect_request5.png" alt="" /></code></pre>
 </body>
 </html>
