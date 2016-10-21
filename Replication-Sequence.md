@@ -8,7 +8,7 @@
 <p><strong>1-1. 동기화 테이블 추가</strong></p>
 
 
-<p><img src="https://github.com/kayform/bwcontrol/blob/master/Sequence_bw_platform.png" alt="" /></p>
+<p><img src="https://github.com/kayform/bwcontrol/blob/master/images/Sequence_bw_platform.png" alt="" /></p>
 
 
 <p><b>Control/Changing Data Flow</b></p>
@@ -32,7 +32,7 @@
 <p><strong>1-3. Kafka connect 생성</strong></p>
 
 
-<p><img src="https://github.com/kayform/bwcontrol/blob/master/Sequence_bw_platform2.png" alt="" /></p>
+<p><img src="https://github.com/kayform/bwcontrol/blob/master/images/Sequence_bw_platform2.png" alt="" /></p>
 
 
 <p><b>Control/Changing Data Flow</b></p>
