@@ -26,7 +26,7 @@ pg_create_ingest_table(text connection name);<br/>pg_delete_ingest_table(text co
 	<p><a href="http://222.110.153.159/boards/82/topics/82" class="external">API정의서 참조</a></p>
 </blockquote>
 <h3 ><strong>Flow chart</strong><a href="#Flow-chart-2" class="wiki-anchor">&para;</a></h3>
-<pre><code><img src="https://github.com/kayform/bwcontrol/blob/master/Flowchart_kafka_connect_request2.png" alt="" /><br /><img src="https://github.com/kayform/bwcontrol/blob/master/images/Flowchart_kafka_connect_request3.png" alt="" /></code></pre>
+<pre><code><img src="https://github.com/kayform/bwcontrol/blob/master/images/Flowchart_kafka_connect_request2.png" alt="" /><br /><img src="https://github.com/kayform/bwcontrol/blob/master/images/Flowchart_kafka_connect_request3.png" alt="" /></code></pre>
 <a name="3동기화-중단실행"></a>
 <h2 ><b>3.동기화 중단/실행</b><a href="#3동기화-중단실행" class="wiki-anchor">&para;</a></h2>
 <a name="Synopsis-3"></a>
