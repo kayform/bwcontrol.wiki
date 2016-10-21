@@ -13,7 +13,7 @@ pg_create_ingest_table(text connection name);<br/>pg_delete_ingest_table(text co
 <a href="http://222.110.153.159/boards/82/topics/82" class="external">API정의서 참조</a>
 </blockquote>
 <h3 ><strong>Flow chart</strong><a href="#Flow-chart" class="wiki-anchor">&para;</a></h3>
-<pre><code><img src="https://github.com/kayform/bwcontrol/blob/master/Flowchart_kafka_connect_request.png" alt="" /></code></pre>
+<pre><code><img src="https://github.com/kayform/bwcontrol/blob/master/images/Flowchart_kafka_connect_request.png" alt="" /></code></pre>
 <h2 ><b>2.동기화 테이블 매핑</b><a href="#2동기화-테이블-매핑" class="wiki-anchor">&para;</a></h2>
 <h3 ><strong>Synopsis</strong><a href="#Synopsis-2" class="wiki-anchor">&para;</a></h3>
 <pre><code>Postgresql의 동기화 테이블 정보를 설정하고 Replication client(bottledwater process)을 <br /> 실행/중지하거나 변경된 테이블 리스트를 갱신 요청 Kafka connect에 Connection URL에 PUT request를 <br /> 이용하여 변경된 동기화 테이블 리스트 및 기타 Kafka connect의 설정정보를 반영.</code></pre>
@@ -26,7 +26,7 @@ pg_create_ingest_table(text connection name);<br/>pg_delete_ingest_table(text co
 	<p><a href="http://222.110.153.159/boards/82/topics/82" class="external">API정의서 참조</a></p>
 </blockquote>
 <h3 ><strong>Flow chart</strong><a href="#Flow-chart-2" class="wiki-anchor">&para;</a></h3>
-<pre><code><img src="https://github.com/kayform/bwcontrol/blob/master/Flowchart_kafka_connect_request2.png" alt="" /><br /><img src="https://github.com/kayform/bwcontrol/blob/master/Flowchart_kafka_connect_request3.png" alt="" /></code></pre>
+<pre><code><img src="https://github.com/kayform/bwcontrol/blob/master/Flowchart_kafka_connect_request2.png" alt="" /><br /><img src="https://github.com/kayform/bwcontrol/blob/master/images/Flowchart_kafka_connect_request3.png" alt="" /></code></pre>
 <a name="3동기화-중단실행"></a>
 <h2 ><b>3.동기화 중단/실행</b><a href="#3동기화-중단실행" class="wiki-anchor">&para;</a></h2>
 <a name="Synopsis-3"></a>
@@ -44,7 +44,7 @@ pg_create_ingest_table(text connection name);<br/>pg_delete_ingest_table(text co
 </blockquote>
 <a name="Flow-chart-3"></a>
 <h3 ><strong>Flow chart</strong><a href="#Flow-chart-3" class="wiki-anchor">&para;</a></h3>
-<pre><code><img src="https://github.com/kayform/bwcontrol/blob/master/Flowchart_kafka_connect_request4.png" alt="" /></code></pre>
+<pre><code><img src="https://github.com/kayform/bwcontrol/blob/master/images/Flowchart_kafka_connect_request4.png" alt="" /></code></pre>
 <a name="4동기화-상태-확인"></a>
 <h2 ><b>4.동기화 상태 확인</b><a href="#4동기화-상태-확인" class="wiki-anchor">&para;</a></h2>
 <a name="Synopsis-4"></a>
@@ -62,6 +62,6 @@ pg_create_ingest_table(text connection name);<br/>pg_delete_ingest_table(text co
 </blockquote>
 <a name="Flow-chart-4"></a>
 <h3 ><strong>Flow chart</strong><a href="#Flow-chart-4" class="wiki-anchor">&para;</a></h3>
-<pre><code><img src="https://github.com/kayform/bwcontrol/blob/master/Flowchart_kafka_connect_request5.png" alt="" /></code></pre>
+<pre><code><img src="https://github.com/kayform/bwcontrol/blob/master/images/Flowchart_kafka_connect_request5.png" alt="" /></code></pre>
 </body>
 </html>
