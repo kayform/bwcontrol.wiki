@@ -20,7 +20,7 @@
 <p><strong>1-2. 동기화 테이블 삭제</strong></p>
 
 
-<p><img src="https://github.com/kayform/bwcontrol/blob/master/Sequence_bw_platform3.png" alt="" /></p>
+<p><img src="https://github.com/kayform/bwcontrol/blob/master/images/Sequence_bw_platform3.png" alt="" /></p>
 
 
 <p><b>Control/Changing Data Flow</b></p>
